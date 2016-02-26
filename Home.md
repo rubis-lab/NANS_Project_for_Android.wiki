@@ -8,16 +8,15 @@ Currently NANS technology supports Android 5.1.1(Lollipop), 4.4.2 (KitKat) and 4
 - Supports Miracast / MHL-HDMI
 - Supports external input devices, resolution adaptation and sound source change
 
-## 5.1.1 Lollipop Update
+####Video Demo 
+- "N-App N-Screen Control on Android by SNU" :
+https://youtu.be/Y-TmMn7kuhU
+- "NANS Technology with In-Vehicle Infotainment System" :
+https://youtu.be/KTYCjc8aoMU
+
+####5.1.1 Lollipop Update
 - Supports individual stacks for each display
 - Supports Full HD Projection
-
-####Video Demo 
-- "N-App N-Screen Control on Android by SNU"
-https://youtu.be/Y-TmMn7kuhU
-
-- "NANS Technology with In-Vehicle Infotainment System"
-https://youtu.be/KTYCjc8aoMU
 
 ## For Developers
 Please be aware installing NANS Android requires to build the whole Android platform and flash it to a device. RUBIS Lab does not take any responsibility for results of flashing your device.
