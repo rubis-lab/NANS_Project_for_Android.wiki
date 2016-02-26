@@ -8,6 +8,10 @@ Currently NANS technology supports Android 5.1.1(Lollipop), 4.4.2 (KitKat) and 4
 - Supports Miracast / MHL-HDMI
 - Supports external input devices, resolution adaptation and sound source change
 
+## 5.1.1 Lollipop Update
+- Supports individual stacks for each display
+- Supports Full HD Projection
+
 ####Video Demo 
 - "N-App N-Screen Control on Android by SNU"
 https://youtu.be/Y-TmMn7kuhU
