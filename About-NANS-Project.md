@@ -2,9 +2,6 @@ Welcome to the NANS_Project_for_Android wiki!
 
 #N-App N-Screen (NANS) technology for Android
 NANS (N-App N-Screen) project for Android is a modification of Android Framework which enables to launch and display multiple applications on multiple displays. The project aims to utilize resources on a smartphone which can connect multiple displays more efficently. Not only mirrors contents but also projects seperately on each display. It is created by RUBIS Lab. Currently NANS project supports Android 5.1.1, 5.0.1(Lollipop), 4.4.2 (KitKat) and 4.2.2 (Jelly Bean).
-RUBIS N-App N-Screen technology for Android (a.k.a. NANS Platform) is a modification of Android Framework which enables to launch and display multiple applications on multiple displays. The project aims to utilize resources on a smartphone which can connect multiple displays more efficently. Not only mirrors contents but also projects seperately on each display.  It is created by [RUBIS Lab](http://rubis.snu.ac.kr).
-Currently NANS technology supports Android 5.1.1(Lollipop), 4.4.2 (KitKat) and 4.2.2 (Jelly Bean). 
-
 
 ## Video Demo
 - "N-App N-Screen Control on Android by SNU"
