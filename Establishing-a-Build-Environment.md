@@ -24,6 +24,7 @@ Run the following:
     $ sudo apt-get install openjdk-8-jdk
 
 **For Ubuntu <= LTS 14.04**
+
 Please see the reference link.
 
 
