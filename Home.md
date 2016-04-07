@@ -5,10 +5,10 @@ NANS (N-App N-Screen) project for Android is a modification of Android Framework
 
 ## Video Demo
 - "N-App N-Screen Control on Android by SNU"
-[![Video Demo](https://github.com/rubis-lab/images/blob/master/NANS.Technology.with.In-Vehicle.Infotainment.System.PNG)](https://youtu.be/KTYCjc8aoMU "NANS Technology with In-Vehicle Infotainment System")
+[![Video Demo](https://github.com/rubis-lab/images/blob/NANS/NANS.Technology.with.In-Vehicle.Infotainment.System.PNG)](https://youtu.be/KTYCjc8aoMU "NANS Technology with In-Vehicle Infotainment System")
 
 - "NANS Technology with In-Vehicle Infotainment System" 
-[![Video Demo](https://github.com/rubis-lab/images/blob/master/N-App.N-Screen.Control.on.Android.PNG)](https://youtu.be/Y-TmMn7kuhU "N-App N-Screen Control on Android by SNU")
+[![Video Demo](https://github.com/rubis-lab/images/blob/NANS/N-App.N-Screen.Control.on.Android.PNG)](https://youtu.be/Y-TmMn7kuhU "N-App N-Screen Control on Android by SNU")
 
 ## Features
 - Android-based mobile technology
@@ -21,7 +21,7 @@ NANS (N-App N-Screen) project for Android is a modification of Android Framework
 - Supports Full HD Projection
 
 ## What we modified?
-![NANS](https://github.com/rubis-lab/images/blob/master/NANS.Android.Modification.Parts.png)
+![NANS](https://github.com/rubis-lab/images/blob/NANS/NANS.Android.Modification.Parts.png)
 
 ## Licence
 Projects:
