@@ -1,4 +1,4 @@
-_This is a developer's manual which guides you to download the NANS source tree and build a system image proper to your target device. Further more, you can modify the project and build your own. Please try and make contributions for the project._
+_This is a developer's guide which helps you to download the NANS source tree and build a system image proper to your target device. Further more, you can modify the project and build your own. Please try and make contributions for the project._
 
 ###1. Requirements
 Before you download and build the Android source, ensure your system meets the following requirements:
