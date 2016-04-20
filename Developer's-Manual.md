@@ -1,7 +1,6 @@
+_This is a developer's manual which guides you to download the NANS source tree and build a system image proper to your target device. Further more, you can modify the project and build your own. Please try and make contributions for the project._
 
-#### _This is a developer's manual which guides you to download the NANS source tree and build a system image proper to your target device. Further more, you can modify the project and build your own. Please try and make contributions for the project._
-
-##1. Requirements
+###1. Requirements
 Before you download and build the Android source, ensure your system meets the following requirements:
 
 #### Hardware
@@ -13,22 +12,16 @@ Before you download and build the Android source, ensure your system meets the f
 > **Warning:**
 > You may need to backup the phone. Flashing system images will change entire system of the device.
 
-#### Operating system
-
+#### Software
 * **A Linux or Mac OS system (64-bit)**. It is also possible to build Android in a virtual machine on unsupported systems such as Windows.
-
-#### Java Development Kit (JDK)
-* NANS 5.1.1 (Lollipop) - Master branch : Linux - **Java JDK 7**, Mac OS - jdk-7u71-macosx-x64.dmg
-* NANS 4.2.2 (Jelly Bean), 4.4.4 (KitKat): Linux - **Java JDK 6**, Mac OS - Java JDK 
-
-#### Key Packages
+* **Java Development Kit 7**, which you can download from [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).
 * **Python 2.6 -- 2.7**, which you can download from [python.org](http://python.org).
 * **GNU Make 3.81 -- 3.82**, which you can download from [gnu.org](http://gnu.org).
 * **Git 1.7 or newer**. You can find it at [git-scm.com](http://git-scm.com).
 
 For more information, visit http://source.android.com/source/requirements.html
 
-##2. Establishing a Build Environment
+###2. Establishing a Build Environment
 
 You can get information about establishing a build environment from the manual on the official android webpage.
 
@@ -36,7 +29,7 @@ http://source.android.com/source/initializing.html
 
 This is mainly about installing the JDK and other required packages for Linux or Mac OS.
 
-##3. Downloading the NANS Source
+###3. Downloading the NANS Source
 The NANS source tree is located in a Git repository. Here are the repositories of each modified source.
 
 * https://github.com/rubis-lab/NANS_frameworks_base
@@ -86,7 +79,7 @@ Or to check out a branch other than "master", specify it with -b.
 
 For more information, visit http://source.android.com/source/downloading.html
 
-##4. Downloading the Binaries for Nexus Devices
+###4. Downloading the Binaries for Nexus Devices
 For building system for your target device, additional hardware-related proprietary libraries are needed to run.
 
 ####Downloading proprietary binaries
@@ -97,7 +90,7 @@ You can download official binaries for the supported devices from [Google's Nexu
 ####Extracting proprietary binaries
 Each set of binaries comes as a self-extracting script in a compressed archive. Uncompress each archive, run the included self-extracting script from the root of the source tree, then confirm that you agree to the terms of the enclosed license agreement. The binaries and their matching makefiles will be installed in the `vendor/` hierarchy of the source tree.
 
-##5. Building the System
+###5. Building the System
 The basic sequence of build commands is as follows:
 
 ####Set up environment
@@ -132,7 +125,7 @@ After successful build, you will see image files such as '**system.img**', '**bo
 
 Reference : http://source.android.com/source/building.html, http://source.android.com/source/running.html
 
-##6. Flashing NANS Images to the Device
+###6. Flashing NANS Images to the Device
 
 ####Booting into fastboot mode
 The device should be in **fastboot mode** which is a mode in the bootloader that can be used to flash the device.
@@ -169,10 +162,8 @@ Or you can flash individual images:
     $ fastboot flash boot boot.img
     $ fastboot flash userdata userdata.img
     $ fastboot flash recovery recovery.img
-    
 
-
-##7. Using NANS platform
+###7. Using NANS platform
 ####Turning on NANS Option
 As you flash the images, there will be **NANS** option in **Settings**.
 Enable **NANS** and **Multi-Touch** options.
