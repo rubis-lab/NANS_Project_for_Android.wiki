@@ -37,6 +37,13 @@ are released under [Apache 2.0 Licence] (http://www.apache.org/licenses/LICENSE-
 You can ask questions or suggestions on our google group: 
 https://groups.google.com/forum/#!forum/n-app-n-screen-android
 
+## Credits
+Thanks to RUBIS Lab. NANS development team members:
+- Ohchul Kwon <ockwon@rubis.snu.ac.kr>
+- Hwansuk Choi <hschoi@rubis.snu.ac.kr>
+- Daechul Park <dcpark@rubis.snu.ac.kr>
+- Chang-Gun Lee <cglee@snu.ac.kr>
+
 ## About RUBIS Lab.
 RUBIS Lab. is a "Real-time UBiquitous Systems Laboratory" at Seoul National Univercity, Korea.
 We are researching and developing technologies in embedded systems such as smartphones and ECUs.
