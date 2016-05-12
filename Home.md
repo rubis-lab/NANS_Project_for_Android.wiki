@@ -26,6 +26,7 @@ NANS (N-App N-Screen) project for Android is a modification of Android Framework
 ## Licence
 Projects:
 * https://github.com/rubis-lab/N-App-N-Screen-Android 
+* https://github.com/rubis-lab/NANS_frameworks_av
 * https://github.com/rubis-lab/NANS_frameworks_base
 * https://github.com/rubis-lab/NANS_frameworks_native
 * https://github.com/rubis-lab/NANS_packages_apps_settings
