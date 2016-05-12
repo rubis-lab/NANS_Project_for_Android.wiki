@@ -21,7 +21,7 @@ NANS (N-App N-Screen) project for Android is a modification of Android Framework
 - Supports Full HD Projection
 
 ## What we modified?
-![NANS](https://github.com/rubis-lab/images/blob/NANS/NANS.Android.Modification.Parts.png)
+![NANS](https://github.com/rubis-lab/images/blob/master/InputOutput.png)
 
 ## Licence
 Projects:
