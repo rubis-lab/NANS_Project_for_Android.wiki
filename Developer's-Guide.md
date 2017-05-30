@@ -96,9 +96,11 @@ Each set of binaries comes as a self-extracting script in a compressed archive. 
 
 --
 ###5. Building the System
+
 The basic sequence of build commands is as follows:
 
 ####Set up environment
+
 Initialize the environment with the _**envsetup.sh**_ script.
 
     $ source build/envsetup.sh
@@ -107,6 +109,7 @@ or
     $ . build/envsetup.sh
 
 ####Choose a Target
+
 Choose which target to build:
 
     $ lunch
