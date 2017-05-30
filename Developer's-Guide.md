@@ -24,7 +24,7 @@ Before you download and build the Android source, ensure your system meets the f
 For more information, visit http://source.android.com/source/requirements.html
 
 --
-###2. Establishing a Build Environment
+### 2. Establishing a Build Environment
 You can get information about establishing a build environment from the manual on the official android webpage.
 
 http://source.android.com/source/initializing.html
