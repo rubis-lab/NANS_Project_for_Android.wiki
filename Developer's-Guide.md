@@ -23,7 +23,6 @@ Before you download and build the Android source, ensure your system meets the f
 
 For more information, visit http://source.android.com/source/requirements.html
 
---
 ### 2. Establishing a Build Environment
 You can get information about establishing a build environment from the manual on the official android webpage.
 
@@ -31,8 +30,8 @@ http://source.android.com/source/initializing.html
 
 This is mainly about installing the JDK and other required packages for Linux or Mac OS.
 
---
-###3. Downloading the NANS Source
+
+### 3. Downloading the NANS Source
 The NANS source tree is located in a Git repository. Here are the repositories of each modified source.
 
 * https://github.com/rubis-lab/NANS_frameworks_base
@@ -82,8 +81,7 @@ Or to check out a branch other than "master", specify it with -b.
 
 For more information, visit http://source.android.com/source/downloading.html
 
---
-###4. Downloading the Binaries for Nexus Devices
+### 4. Downloading the Binaries for Nexus Devices
 For building system for your target device, additional hardware-related proprietary libraries are needed to run.
 
 #### Downloading proprietary binaries
@@ -94,8 +92,8 @@ You can download official binaries for the supported devices from [Google's Nexu
 #### Extracting proprietary binaries
 Each set of binaries comes as a self-extracting script in a compressed archive. Uncompress each archive, run the included self-extracting script from the root of the source tree, then confirm that you agree to the terms of the enclosed license agreement. The binaries and their matching makefiles will be installed in the `vendor/` hierarchy of the source tree.
 
---
-###5. Building the System
+
+### 5. Building the System
 
 The basic sequence of build commands is as follows:
 
@@ -170,7 +168,6 @@ Or you can flash individual images:
     $ fastboot flash userdata userdata.img
     $ fastboot flash recovery recovery.img
 
---
 ### 7. Using NANS platform
 #### Turning on NANS Option
 As you flash the images, there will be **NANS** option in **Settings**.
