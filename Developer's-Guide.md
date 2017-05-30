@@ -118,6 +118,10 @@ Or you can configure passing the code name as an argument.
 
     $ lunch hammerhead
 
+If you want to build a image for Android Virtual Device (AVD), you have to choose '_aosp_arm-eng_'. Or you can configure passing the code name as an argument.
+
+    $ lunch aosp_arm-eng
+
 #### Build the code
 Build everything with `make`. 
 
