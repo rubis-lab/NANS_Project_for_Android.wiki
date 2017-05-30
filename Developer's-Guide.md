@@ -133,8 +133,7 @@ After successful build, you will see image files such as '**system.img**', '**bo
 
 Reference : http://source.android.com/source/building.html, http://source.android.com/source/running.html
 
---
-###6. Flashing NANS Images to the Device
+### 6. Flashing NANS Images to the Device
 #### Booting into fastboot mode
 The device should be in **fastboot mode** which is a mode in the bootloader that can be used to flash the device.
 
@@ -152,7 +151,7 @@ If it is successful, it shows like below,
 ![Fastboot Mode](https://github.com/rubis-lab/images/blob/NANS/fastbootmode.jpg)
 
 
-####Unlocking the bootloader
+#### Unlocking the bootloader
 It's possible to flash a custom system only if the bootloader allows it, and the bootloader is locked by default. You can unlock the bootloader, but be aware that doing so deletes the user data for privacy reasons (the unlock operation needs to run only once). 
 
 With the device in fastboot mode, unlock the bootloader using:
@@ -160,7 +159,7 @@ With the device in fastboot mode, unlock the bootloader using:
     $ fastboot oem unlock
 
 
-####Flashing System Images on the Device
+#### Flashing System Images on the Device
 Once the device is in fastboot mode, run:
 
     $ fastboot flashall
@@ -172,15 +171,15 @@ Or you can flash individual images:
     $ fastboot flash recovery recovery.img
 
 --
-###7. Using NANS platform
-####Turning on NANS Option
+### 7. Using NANS platform
+#### Turning on NANS Option
 As you flash the images, there will be **NANS** option in **Settings**.
 Enable **NANS** and **Multi-Touch** options.
 
-####Connect with External Displays
+#### Connect with External Displays
 You can use external displays by connecting with SlimPort(HDMI) and/or Miracast.
 - For connecting via SlimPort, you can do simply by connecting the cable.
 - For Miracast connection, you need to turn on the Wi-Fi, go **Settings > Display & lights > Cast screen** and then select the wireless display.
 
-####Controlling NANS
+#### Controlling NANS
 ![NANSControls](https://github.com/rubis-lab/images/blob/NANS/ControlingNANS.png)
