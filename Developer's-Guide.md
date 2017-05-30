@@ -86,12 +86,12 @@ For more information, visit http://source.android.com/source/downloading.html
 ###4. Downloading the Binaries for Nexus Devices
 For building system for your target device, additional hardware-related proprietary libraries are needed to run.
 
-####Downloading proprietary binaries
+#### Downloading proprietary binaries
 You can download official binaries for the supported devices from [Google's Nexus driver page](https://developers.google.com/android/nexus/drivers). Find out your target device's binaries for the same android version as NANS' version, and download it to your WORKING_DIRECTORY.
 
     e.g. NANS(5.1.1) for Nexus 5  --> Nexus 5 ("hammerhead") binaries for Android 5.1.1
 
-####Extracting proprietary binaries
+#### Extracting proprietary binaries
 Each set of binaries comes as a self-extracting script in a compressed archive. Uncompress each archive, run the included self-extracting script from the root of the source tree, then confirm that you agree to the terms of the enclosed license agreement. The binaries and their matching makefiles will be installed in the `vendor/` hierarchy of the source tree.
 
 --
@@ -99,7 +99,7 @@ Each set of binaries comes as a self-extracting script in a compressed archive. 
 
 The basic sequence of build commands is as follows:
 
-####Set up environment
+#### Set up environment
 
 Initialize the environment with the _**envsetup.sh**_ script.
 
@@ -108,7 +108,7 @@ or
 
     $ . build/envsetup.sh
 
-####Choose a Target
+#### Choose a Target
 
 Choose which target to build:
 
@@ -135,7 +135,7 @@ Reference : http://source.android.com/source/building.html, http://source.androi
 
 --
 ###6. Flashing NANS Images to the Device
-####Booting into fastboot mode
+#### Booting into fastboot mode
 The device should be in **fastboot mode** which is a mode in the bootloader that can be used to flash the device.
 
 To flash a device, you will need to use `fastboot` and `adb`, which should be included in your path after a successful build. 
