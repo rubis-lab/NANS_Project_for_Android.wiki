@@ -1,5 +1,3 @@
-# ActivityManager
-
 public class ActivityManager <br />
  extends Object
 
