@@ -18,12 +18,13 @@ java.lang.Object <br />
 
 ### Public methods
 
-| Return Type | Prototype                                                         | Description                        |
-| -------     | ----------------------------------------------------------------- | -----------------------------------|
-| boolean     | setExternalDisplay(String packageName, [Display](https://developer.android.com/reference/android/view/Display.html) display)           | 
-| boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display)                   | 
-| boolean     | setExternalDisplay(String packageName, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag) |
-| boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag)         |
+| Return Type | Prototype                                                           | Description                        |
+| -------     | ------------------------------------------------------------------- | -----------------------------------|
+| boolean     | setExternalDisplay(String packageName, [Display] display)           | 
+| boolean     | setExternalDisplay(int taskId, [Display] display)                   | 
+| boolean     | setExternalDisplay(String packageName, [Display] display, int flag) |
+| boolean     | setExternalDisplay(int taskId, [Display] display, int flag)         |
+
 ---
 ## Constants
 
@@ -36,3 +37,21 @@ java.lang.Object <br />
 
 ---
 ## Public methods
+
+### setExternalDisplay
+`boolean setExternalDisplay(String packageName, Display display)`
+
+### setExternalDisplay
+`boolean setExternalDisplay(int taskId, Display display)`
+
+### setExternalDisplay
+`boolean setExternalDisplay(String packageName, Display display, int flag)`
+
+### setExternalDisplay
+`boolean setExternalDisplay(int taskId, Display display, int flag)`
+
+
+
+---
+
+[Display]: https://developer.android.com/reference/android/view/Display.html
