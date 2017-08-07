@@ -47,8 +47,8 @@ java.lang.Object <br />
 ## Public methods
 
 ### setExternalDisplay
-###### boolean setExternalDisplay(String packageName, [Display] display)
-#### Equivalent to calling [setExternalDisplay(String, Display, int)](#setexternaldisplay-2) with [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
+###### boolean setExternalDisplay (String packageName, [Display] display)
+#### Equivalent to calling [setExternalDisplay(String, Display, int)](#setexternaldisplay-2) with the [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
 #### Parameters
 | Name        | Description                                                       |
 | ----------- | ----------------------------------------------------------------- |
@@ -58,8 +58,8 @@ java.lang.Object <br />
 <br />
 
 ### setExternalDisplay
-###### boolean setExternalDisplay(int taskId, [Display] display)
-#### Equivalent to calling [setExternalDisplay(int, Display, int)](#setexternaldisplay-3) with [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
+###### boolean setExternalDisplay (int taskId, [Display] display)
+#### Equivalent to calling [setExternalDisplay(int, Display, int)](#setexternaldisplay-3) with the [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
 #### Parameters
 | Name    | Description                                                       |
 | ------- | ----------------------------------------------------------------- |
@@ -70,8 +70,8 @@ java.lang.Object <br />
 <br />
 
 ### setExternalDisplay
-###### boolean setExternalDisplay(String packageName, [Display] display, int flag)
-#### Ask that the package associated with a given pacakge name be moved to the display with flag.
+###### boolean setExternalDisplay (String packageName, [Display] display, int flag)
+#### Ask that the package associated with a given pacakge name be moved to the display with the flag.
 #### Parameters
 | Name        | Description                                                       |
 | ----------- | ----------------------------------------------------------------- |
@@ -82,8 +82,8 @@ java.lang.Object <br />
 <br />
 
 ### setExternalDisplay
-###### boolean setExternalDisplay(int taskId, [Display] display, int flag)
-#### Ask that the task associated with a given task ID be moved to the display with flag.
+###### boolean setExternalDisplay (int taskId, [Display] display, int flag)
+#### Ask that the task associated with a given task ID be moved to the display with the flag.
 #### Parameters
 | Name    | Description                                                       |
 | ------- | ----------------------------------------------------------------- |
