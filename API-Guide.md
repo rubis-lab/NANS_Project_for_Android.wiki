@@ -24,3 +24,15 @@ java.lang.Object <br />
 | boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display)                   | 
 | boolean     | setExternalDisplay(String packageName, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag) |
 | boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag)         |
+---
+## Constants
+
+### SET_EXTERNAL_DISPLAY_AND_STAY
+`int SET_EXTERNAL_DISPLAY_AND_STAY`
+
+### SET_EXTERNAL_DISPLAY_AND_GO_HOME
+`int SET_EXTERNAL_DISPLAY_AND_GO_HOME`
+
+
+---
+## Public methods
