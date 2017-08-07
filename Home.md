@@ -59,6 +59,3 @@ Thanks to RUBIS Lab. NANS development team members:
 RUBIS Lab. is a "Real-time UBiquitous Systems Laboratory" at Seoul National Univercity, Korea.
 We are researching and developing technologies in embedded systems such as smartphones and ECUs.
 Webpage: http://rubis.snu.ac.kr
-명사: 플랫폼, 강령, 연단, 단, 정강...
-동사: 싣다, 올려 싣다, 연단에 서서 연설하다
-형용사: 플랫폼의, 구두가 플랫폼의, 구두 바닥이 플랫폼의
