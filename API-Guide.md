@@ -50,27 +50,47 @@ java.lang.Object <br />
 ###### boolean setExternalDisplay(String packageName, [Display] display)
 #### Equivalent to calling [setExternalDisplay(String, Display, int)](#setexternaldisplay-2) with [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
 #### Parameters
-| Name | Description                                                                  |
-| ---- | --------------------------------------------------------------------- |
-| packageName  | **String**  ss                                       |
-| display  | **[Display]** |
+| Name        | Description                                                       |
+| ----------- | ----------------------------------------------------------------- |
+| packageName | **String** The name of the package that is to be moved.           |
+| display     | **[Display]** The Display object where the package will be moved. |
 
 <br />
+
 ### setExternalDisplay
 ###### boolean setExternalDisplay(int taskId, [Display] display)
-##### Equivalent to calling [setExternalDisplay(int, Display, int)](#setexternaldisplay-3) with [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
+#### Equivalent to calling [setExternalDisplay(int, Display, int)](#setexternaldisplay-3) with [SET_EXTERNAL_DISPLAY_AND_STAY] flag.
+#### Parameters
+| Name    | Description                                                       |
+| ------- | ----------------------------------------------------------------- |
+| taskId  | **int** The identifier of the task to be moved.                   |
+| display | **[Display]** The Display object where the package will be moved. |
+
 
 <br />
 
 ### setExternalDisplay
 ###### boolean setExternalDisplay(String packageName, [Display] display, int flag)
-##### Ask that the package associated with a given pacakge name be moved to the Display with flag.
+#### Ask that the package associated with a given pacakge name be moved to the display with flag.
+#### Parameters
+| Name        | Description                                                       |
+| ----------- | ----------------------------------------------------------------- |
+| packageName | **String** The name of the package that is to be moved.           |
+| display     | **[Display]** The Display object where the package will be moved. |
+| flag        | **int** Additional operational flag.<br /> Value is either SET_EXTERNAL_DISPLAY_AND_STAY or SET_EXTERNAL_DISPLAY_AND_GO_HOME. |
 
 <br />
 
 ### setExternalDisplay
 ###### boolean setExternalDisplay(int taskId, [Display] display, int flag)
-##### Ask that the task associated with a given task ID be moved to the Display with flag.
+#### Ask that the task associated with a given task ID be moved to the display with flag.
+#### Parameters
+| Name    | Description                                                       |
+| ------- | ----------------------------------------------------------------- |
+| taskId  | **int** The identifier of the task to be moved.                   |
+| display | **[Display]** The Display object where the package will be moved. |
+| flag    | **int** Additional operational flag.<br /> Value is either SET_EXTERNAL_DISPLAY_AND_STAY or SET_EXTERNAL_DISPLAY_AND_GO_HOME. |
+
 
 
 ---
