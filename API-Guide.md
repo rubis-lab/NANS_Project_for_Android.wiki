@@ -6,6 +6,8 @@ public class ActivityManager <br />
 java.lang.Object <br />
  ↳ android.app.ActivityManager
 
+#### This is the extension of the original [ActivityManager](https://developer.android.com/reference/android/app/ActivityManager.html) to provide NANS featuring method.
+
 ---
 ## Summary
 
