@@ -1,9 +1,9 @@
-# Overview
-- ### [Home]
+# [Overview][Home]
+# Docs
 - ### [Quick Start Guide]
 - ### [Developer's Guide]
-# Docs
-- [ActivityManager]
+- ### API Documents
+  - [ActivityManager]
 
 [Home]: https://github.com/rubis-lab/NANS_Project_for_Android/wiki/home
 [Quick Start Guide]: https://github.com/rubis-lab/NANS_Project_for_Android/wiki/Quick-Start-Guide
