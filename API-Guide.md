@@ -21,6 +21,6 @@ java.lang.Object <br />
 | Return Type | Prototype                                                         | Description                        |
 | -------     | ----------------------------------------------------------------- | -----------------------------------|
 | boolean     | setExternalDisplay(String packageName, [Display](https://developer.android.com/reference/android/view/Display.html) display)           | 
-| boolean     | setExternalDisplay(int taskId, Display display)                   | 
-| boolean     | setExternalDisplay(String packageName, Display display, int flag) |
-| boolean     | setExternalDisplay(int taskId, Display display, int flag)         |
+| boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display)                   | 
+| boolean     | setExternalDisplay(String packageName, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag) |
+| boolean     | setExternalDisplay(int taskId, [Display](https://developer.android.com/reference/android/view/Display.html) display, int flag)         |
