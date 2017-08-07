@@ -1,5 +1,9 @@
-# My menu
+# Guide
 * [Home][home]
+* [Quick Start Guide]
+* [Developer's Guide]
+# Docs
+* [API documents]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
