@@ -20,10 +20,10 @@ java.lang.Object <br />
 
 | Return Type | Prototype                                                           | Description                        |
 | -------     | ------------------------------------------------------------------- | -----------------------------------|
-| boolean     | setExternalDisplay(String packageName, [Display] display)           | 
-| boolean     | setExternalDisplay(int taskId, [Display] display)                   | 
-| boolean     | setExternalDisplay(String packageName, [Display] display, int flag) |
-| boolean     | setExternalDisplay(int taskId, [Display] display, int flag)         |
+| boolean     | [setExternalDisplay](#setexternaldisplay)(String packageName, [Display] display)           | 
+| boolean     | [setExternalDisplay](#setexternaldisplay-1)(int taskId, [Display] display)                   | 
+| boolean     | [setExternalDisplay](#setexternaldisplay-2)(String packageName, [Display] display, int flag) |
+| boolean     | [setExternalDisplay](#setexternaldisplay-3)(int taskId, [Display] display, int flag)         |
 
 ---
 ## Constants
