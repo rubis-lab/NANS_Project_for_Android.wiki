@@ -11,16 +11,16 @@ java.lang.Object <br />
 
 ### Constants
 
-| Type | Name                             | Description                               |
-| ---- | -------------------------------- | ------------------------------------------|
-| int  | SET_EXTERNAL_DISPLAY_AND_STAY    | |
-| int  | SET_EXTERNAL_DISPLAY_AND_GO_HOME | |
+| Type | Name                                                                  |
+| ---- | --------------------------------------------------------------------- |
+| int  | [SET_EXTERNAL_DISPLAY_AND_STAY](#set_external_display_and_stay)       |
+| int  | [SET_EXTERNAL_DISPLAY_AND_GO_HOME](#set_external_display_and_go_home) |
 
 ### Public methods
 
-| Return Type | Prototype                                                           | Description                        |
-| -------     | ------------------------------------------------------------------- | -----------------------------------|
-| boolean     | [setExternalDisplay](#setexternaldisplay)(String packageName, [Display] display)           | 
+| Return Type | Prototype                                                                                    |
+| -------     | -------------------------------------------------------------------------------------------- |
+| boolean     | [setExternalDisplay](#setexternaldisplay)(String packageName, [Display] display)             | 
 | boolean     | [setExternalDisplay](#setexternaldisplay-1)(int taskId, [Display] display)                   | 
 | boolean     | [setExternalDisplay](#setexternaldisplay-2)(String packageName, [Display] display, int flag) |
 | boolean     | [setExternalDisplay](#setexternaldisplay-3)(int taskId, [Display] display, int flag)         |
@@ -29,26 +29,26 @@ java.lang.Object <br />
 ## Constants
 
 ### SET_EXTERNAL_DISPLAY_AND_STAY
-`int SET_EXTERNAL_DISPLAY_AND_STAY`
+int SET_EXTERNAL_DISPLAY_AND_STAY
 
 ### SET_EXTERNAL_DISPLAY_AND_GO_HOME
-`int SET_EXTERNAL_DISPLAY_AND_GO_HOME`
+int SET_EXTERNAL_DISPLAY_AND_GO_HOME
 
 
 ---
 ## Public methods
 
 ### setExternalDisplay
-`boolean setExternalDisplay(String packageName, Display display)`
+boolean setExternalDisplay(String packageName, Display display)
 
 ### setExternalDisplay
-`boolean setExternalDisplay(int taskId, Display display)`
+boolean setExternalDisplay(int taskId, Display display)
 
 ### setExternalDisplay
-`boolean setExternalDisplay(String packageName, Display display, int flag)`
+boolean setExternalDisplay(String packageName, Display display, int flag)
 
 ### setExternalDisplay
-`boolean setExternalDisplay(int taskId, Display display, int flag)`
+boolean setExternalDisplay(int taskId, Display display, int flag)
 
 
 
