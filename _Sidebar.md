@@ -1,7 +1,7 @@
 # Overview
-- [Home]
-- [Quick Start Guide]
-- [Developer's Guide]
+- ### [Home]
+- ### [Quick Start Guide]
+- ### [Developer's Guide]
 # Docs
 - [ActivityManager]
 
