@@ -11,10 +11,10 @@ java.lang.Object <br />
 
 ### Constants
 
-| Type | Name                                                                  |
-| ---- | --------------------------------------------------------------------- |
-| int  | [SET_EXTERNAL_DISPLAY_AND_STAY]                                       |
-| int  | [SET_EXTERNAL_DISPLAY_AND_GO_HOME](#set_external_display_and_go_home) |
+| Type | Name                               |
+| ---- | ---------------------------------- |
+| int  | [SET_EXTERNAL_DISPLAY_AND_STAY]    |
+| int  | [SET_EXTERNAL_DISPLAY_AND_GO_HOME] |
 
 ### Public methods
 
@@ -77,7 +77,7 @@ java.lang.Object <br />
 | ----------- | ----------------------------------------------------------------- |
 | packageName | **String** The name of the package that is to be moved.           |
 | display     | **[Display]** The Display object where the package will be moved. |
-| flag        | **int** Additional operational flag.<br /> Value is either SET_EXTERNAL_DISPLAY_AND_STAY or SET_EXTERNAL_DISPLAY_AND_GO_HOME. |
+| flag        | **int** Additional operational flag.<br /> Value is either [SET_EXTERNAL_DISPLAY_AND_STAY] or [SET_EXTERNAL_DISPLAY_AND_GO_HOME]. |
 
 <br />
 
@@ -89,7 +89,7 @@ java.lang.Object <br />
 | ------- | ----------------------------------------------------------------- |
 | taskId  | **int** The identifier of the task to be moved.                   |
 | display | **[Display]** The Display object where the package will be moved. |
-| flag    | **int** Additional operational flag.<br /> Value is either SET_EXTERNAL_DISPLAY_AND_STAY or SET_EXTERNAL_DISPLAY_AND_GO_HOME. |
+| flag    | **int** Additional operational flag.<br /> Value is either [SET_EXTERNAL_DISPLAY_AND_STAY] or [SET_EXTERNAL_DISPLAY_AND_GO_HOME]. |
 
 
 
@@ -97,3 +97,4 @@ java.lang.Object <br />
 
 [Display]: https://developer.android.com/reference/android/view/Display.html
 [SET_EXTERNAL_DISPLAY_AND_STAY]: #set_external_display_and_stay
+[SET_EXTERNAL_DISPLAY_AND_GO_HOME]: #set_external_display_and_go_home
