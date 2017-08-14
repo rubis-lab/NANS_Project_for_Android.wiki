@@ -1,4 +1,4 @@
-## How can I use NANS sdk on my desktop( AVD(android virtual device), emulator )?
+## How can I use NANS sdk on my desktop, AVD(android virtual device), emulator?
 
 ### Windows
 #### Prerequisite
@@ -6,7 +6,7 @@
 - android **SDK 7.1.1 (API level 25)**
 - android emulator
 - android system image for **API level 25, x86 architecture**
-- **NANS system image**
+- [**NANS system image**][download_link]
 
 #### Install android SDK 7.1.1 and android emulator
 1. Open Android Studio, and go to android **SDK manager** (Tools -> Android -> SDK Manager).
@@ -24,4 +24,6 @@
 
 1. Open `AppData` folder. ( Run a command (`Window + R`) and type `%appdata%` and enter. and `Alt + upper` arrow will show you that. )
 2. Go to `.\local\Android\sdk\android-25\google_apis\x86`.
-3. replace the `build.prop`, `kernel-qemu`, `kernel-ranchu`, `ramdisk.img`, `system.img`, `userdata.img` with downloaded one, respectively.
+3. replace the `build.prop`, `kernel-qemu`, `kernel-ranchu`, `ramdisk.img`, `system.img`, `userdata.img` with [downloaded one][download_link], respectively.
+
+[download_link]: https://drive.google.com/open?id=0B3BVSz5945YAVVhhYWtpeFZSWnc
