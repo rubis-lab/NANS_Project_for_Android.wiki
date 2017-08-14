@@ -26,13 +26,15 @@
 1. Open `AppData` folder. ( Run a command (`Window + R`) and type `%appdata%` and enter. `Alt + upper arrow` will show you that. )
 2. Go to `.\local\Android\sdk\android-25\google_apis\x86`.
 3. replace the `build.prop`, `kernel-qemu`, `kernel-ranchu`, `ramdisk.img`, `system.img`, `userdata.img` with [downloaded one][system_image_link], respectively.
+4. Now you can use NANS features in android emulator.
 
-#### Install NANS system image
+#### Install NANS SDK
 > **Please backup the original android.jar prior to replacing.**
 
 1. Open `AppData` folder. ( Run a command (`Window + R`) and type `%appdata%` and enter. `Alt + upper arrow` will show you that. )
 2. Go to `.\local\Android\platform`.
-3. replace the `android.jar` with [downloaded one][SDK_link], respectively.
+3. Replace the `android.jar` with [downloaded one][SDK_link], respectively.
+4. Now you can use NANS APIs in your project.
 
 [system_image_link]: https://drive.google.com/drive/folders/0B3JfEM3GV0L6UlBtV1F1anV6SWM?usp=sharing
 [SDK_link]: https://drive.google.com/drive/folders/0B3JfEM3GV0L6SGV5UkRiSVBhY3c?usp=sharing
