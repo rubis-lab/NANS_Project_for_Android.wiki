@@ -26,4 +26,4 @@
 2. Go to `.\local\Android\sdk\android-25\google_apis\x86`.
 3. replace the `build.prop`, `kernel-qemu`, `kernel-ranchu`, `ramdisk.img`, `system.img`, `userdata.img` with [downloaded one][download_link], respectively.
 
-[download_link]: https://drive.google.com/open?id=0B3BVSz5945YAVVhhYWtpeFZSWnc
+[download_link]: https://drive.google.com/open?id=0B3JfEM3GV0L6UDNPN05VaklnS1k
