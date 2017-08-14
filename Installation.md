@@ -1,4 +1,4 @@
-## How can I use NANS sdk on my desktop, AVD(android virtual device), emulator?
+## How can I use NANS sdk on my desktop, AVD, emulator?
 
 ### Windows
 #### Prerequisite
