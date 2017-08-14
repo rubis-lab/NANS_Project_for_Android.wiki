@@ -22,6 +22,6 @@
 #### Install NANS system image
 > **Please backup the original android-25 folder prior to replacing.**
 
-1. Open AppData folder. ( Run a command (`Window + R`) and type `%appdata%` and enter. and `Alt + upper` arrow will show you it. )
+1. Open AppData folder. ( Run a command (`Window + R`) and type `%appdata%` and enter. and `Alt + upper` arrow will show you that. )
 2. Go to `.\local\Android\sdk\android-25\google_apis\x86`.
 3. replace the `build.prop`, `kernel-qemu`, `kernel-ranchu`, `ramdisk.img`, `system.img`, `userdata.img` with downloaded one, respectively.
