@@ -2,7 +2,7 @@
 
 ### Windows
 #### Prerequisite
-- android studio 2.3
+- android studio 2.3 or newer
 - android **SDK 7.1.1 (API level 25)**
 - android emulator
 - android system image for **API level 25, x86 architecture**
