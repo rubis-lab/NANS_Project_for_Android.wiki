@@ -23,7 +23,7 @@ Currently NANS project supports Android 5.1.1(Lollipop).
 - Supports Full HD Projection.
 
 ## For a Quick Start
-Those who want to quickly start to see and experience NANS platform with Nexus 5, please see this project's Wiki, [Quick Start Guide](https://github.com/rubis-lab/NANS_Project_for_Android/wiki/0.-Quick-Start-Guide).
+Those who want to quickly start to see and experience NANS platform with Nexus 5, please see this project's Wiki, [Quick Start Guide](https://github.com/rubis-lab/NANS_Project_for_Android/wiki/Quick-Start-Guide).
 
 > **Warning :** Please be aware that installing NANS platform need to flash system images to the device. 
 > RUBIS Lab does not take any responsibility for results of flashing your device. 
